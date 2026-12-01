@@ -21,18 +21,24 @@ It does very bare minimum. Just login.
 all acquired from fauux's login page.
 
 ## Installation
-
-- `git clone https://github.com/faisalhsn/sddm-wired-theme`
-- copy directory to  `/usr/share/sddm/themes/` using `sudo cp -r sddm-wired-theme /usr/share/sddm/themes/`
-- install ```sddm``` ```qt5-multimedia```  ```qt5-quickcontrols``` ````noto-fonts````
-- set sddm as your current login manager ```systemctl enable sddm && systemctl start sddm```
-
-on Debian (or based distros) you can install these components using:
-
 ```
-sudo apt install --no-install-recommends qml-module-qtquick-controls sddm fonts-noto #sddm comes with plasma-desktop; hence this flag
+git clone https://github.com/faisalhsn/sddm-wired-theme
+sudo cp -r sddm-wired-theme /usr/share/sddm/themes/
 ```
 
+Install ```sddm qml-module-qtquick-controls qml6-module-qtmultimedia qml6-module-qtquick-controls```
+
+On Debian (based distros) you can install these components using:
+
+```
+sudo apt install --no-install-recommends qml-module-qtquick-controls qml6-module-qtmultimedia qml6-module-qtquick-controls qml6-module-qtquick-layouts sddm fonts-noto
+```
+
+Enable SDDM and reboot
+```
+sudo systemctl enable sddm
+sudo reboot
+```
 ## Usage
 Open up your configuration file `/etc/sddm.conf` and set `sddm-wired-theme` as your current theme
 
